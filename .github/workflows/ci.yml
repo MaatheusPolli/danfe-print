@@ -1,4 +1,4 @@
-name: CI
+﻿name: CI
 
 # Suite FPC (Free Pascal): roda em runners hospedados sem licenca do Delphi.
 # Build Delphi/GUI continua manual (IDE ou runner self-hosted com RAD Studio).
@@ -11,7 +11,7 @@ jobs:
   test-fpc:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           submodules: false
       - name: Instalar Free Pascal
