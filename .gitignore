@@ -40,3 +40,7 @@ third_party/FPDF-Pascal/
 
 # Artefatos de build (exe, dcu, ppu, logs)
 bin/
+docs/post-linkedin.md
+
+# Documentação interna: não versionar
+docs/
