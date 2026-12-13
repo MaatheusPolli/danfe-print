@@ -1,4 +1,4 @@
-name: CI
+﻿name: CI
 
 # Suite FPC (Free Pascal): roda em runners hospedados sem licenca do Delphi.
 # Build Delphi/GUI continua manual (IDE ou runner self-hosted com RAD Studio).
