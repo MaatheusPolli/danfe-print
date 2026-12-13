@@ -1,7 +1,8 @@
 @echo off
 rem Build local via linha de comando.
 rem
-rem  1) Alvo FPC (console, sem VCL, sem licenca): sh test-fpc.sh 
+rem  1) Alvo FPC (console, sem VCL, sem licenca): sh test-fpc.sh (suite)
+rem     e DanfePrintFpc.lpr (executavel de linha de comando).
 rem     Requer fpc no PATH e third_party\FPDF-Pascal clonado.
 rem  2) Alvo Delphi (GUI + testes): este script. Requer dcc32 no PATH e
 rem     Delphi com compilacao por linha de comando (Trial/CE nao suporta).
