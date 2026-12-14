@@ -2,7 +2,7 @@
 
 { Executa a acao pedida na linha de comando e devolve o exit code. }
 
-{$IFDEF FPC}{$mode delphi}{$H+}{$ENDIF}
+{$IFDEF FPC}{$mode delphi}{$H+}{$codepage UTF8}{$ENDIF}
 
 interface
 
@@ -45,9 +45,9 @@ uses
 
 resourcestring
   SGerado = 'Gerado: %s';
-  SLoteResumo = 'Lote conclu'#$ED'do: %d sucesso(s), %d erro(s)';
+  SLoteResumo = 'Lote concluído: %d sucesso(s), %d erro(s)';
   SErroUso = 'Erro: %s';
-  SUseHelp = 'Use --help para ver as op'#$E7''#$F5'es.';
+  SUseHelp = 'Use --help para ver as opções.';
 
 procedure TStdConsole.Out(const AText: string);
 begin

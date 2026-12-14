@@ -12,7 +12,7 @@ uses
   App.Bootstrap;
 
 begin
-  { Mensagens acentuadas (CP1252) saem corretas no console do Windows. }
-  {$IFDEF MSWINDOWS}SetConsoleOutputCP(1252);{$ENDIF}
+  { As mensagens do CLI usam UTF-8 também no console do Windows. }
+  {$IFDEF MSWINDOWS}SetConsoleOutputCP(65001);{$ENDIF}
   ExitCode := TAppBootstrap.Run;
 end.
